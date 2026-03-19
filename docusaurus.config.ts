@@ -11,10 +11,10 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://your-username.github.io',
+  url: 'https://zhangjunjie-glitch.github.io',
   baseUrl: '/my-wiki/',
 
-  organizationName: 'your-username',
+  organizationName: 'zhangjunjie-glitch',
   projectName: 'my-wiki',
 
   onBrokenLinks: 'warn',
@@ -31,7 +31,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           routeBasePath: 'docs',
-          editUrl: 'https://github.com/your-username/my-wiki/edit/main/',
+          editUrl: 'https://github.com/zhangjunjie-glitch/my-wiki/edit/master/',
         },
         blog: {
           showReadingTime: true,
@@ -39,7 +39,7 @@ const config: Config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          editUrl: 'https://github.com/your-username/my-wiki/edit/main/',
+          editUrl: 'https://github.com/zhangjunjie-glitch/my-wiki/edit/master/',
           blogTitle: '动态',
           blogDescription: '记录工作和学习中的思考',
           onInlineTags: 'warn',
@@ -80,7 +80,7 @@ const config: Config = {
         },
         {to: '/blog', label: '动态', position: 'left'},
         {
-          href: 'https://github.com/your-username/my-wiki',
+          href: 'https://github.com/zhangjunjie-glitch/my-wiki',
           label: 'GitHub',
           position: 'right',
         },
@@ -107,7 +107,7 @@ const config: Config = {
           title: '更多',
           items: [
             {label: '动态', to: '/blog'},
-            {label: 'GitHub', href: 'https://github.com/your-username/my-wiki'},
+            {label: 'GitHub', href: 'https://github.com/zhangjunjie-glitch/my-wiki'},
           ],
         },
       ],
