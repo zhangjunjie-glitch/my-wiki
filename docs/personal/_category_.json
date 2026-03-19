@@ -1,0 +1,8 @@
+{
+  "label": "个人知识",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "个人学习笔记、读书摘要和技能积累。"
+  }
+}

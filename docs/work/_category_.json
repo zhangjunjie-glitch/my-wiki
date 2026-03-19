@@ -1,0 +1,8 @@
+{
+  "label": "工作笔记",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "工作中积累的技术文档、测试经验和工具使用指南。"
+  }
+}

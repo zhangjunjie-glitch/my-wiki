@@ -1,0 +1,8 @@
+{
+  "label": "测试相关",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "测试用例编写、自动化测试、测试工具等相关文档。"
+  }
+}
